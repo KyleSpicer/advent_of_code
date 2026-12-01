@@ -32,6 +32,3 @@ pub fn read_lines(path: impl AsRef<Path>) -> io::Result<Vec<String>> {
     let lines: Vec<String> = reader.lines().collect::<io::Result<Vec<String>>>()?;
     Ok(lines)
 }
-
-
-

@@ -1,3 +1,9 @@
 [workspace]
 members = ["aoc", "day*"]
 resolver = "3"
+
+[profile.release]
+strip = true         # remove symbols from the binary
+lto = true           # optimize across all crates at link time, dropping unused code
+codegen-units = 1    # compile as one unit so the optimizer sees everything (slower to build)
+panic = "abort"      # on panic, exit at once instead of unwinding the stack
