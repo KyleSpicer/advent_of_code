@@ -14,3 +14,4 @@ My solutions to [Advent of Code](https://adventofcode.com), the yearly set of pr
 | 2023 | [2023](2023) | Python |
 | 2024 | [2024](2024) | Python (day 13 in PowerShell) |
 | 2025 | [2025](2025) | PowerShell |
+| 2026 | [2026](2026) | Rust |
