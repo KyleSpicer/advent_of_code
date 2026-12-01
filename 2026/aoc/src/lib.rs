@@ -21,10 +21,16 @@ use std::path::Path;
 ///     println!("{line}");
 /// }
 /// # Ok::<(), std::io::Error>(())
-/// ``` 
+/// ```
 pub fn read_lines(path: impl AsRef<Path>) -> io::Result<Vec<String>> {
-    let reader:BufReader<File> = BufReader::new(File::open(path)?);
-    reader.lines().collect()
+    let file: File = File::open(path)?; // open file or return the error
+    let reader: BufReader<File> = BufReader::new(file); // wrap file in a buffered reader
+
+    // iterator of io::Result<String>
+    // gather into a Vector or return the error
+    // return the lines, wrapped in Ok
+    let lines: Vec<String> = reader.lines().collect::<io::Result<Vec<String>>>()?;
+    Ok(lines)
 }
 
 
