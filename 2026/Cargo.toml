@@ -1,0 +1,3 @@
+[workspace]
+members = ["aoc", "day*"]
+resolver = "3"
