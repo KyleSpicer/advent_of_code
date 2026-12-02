@@ -60,14 +60,13 @@ fn part_two(program: &str) -> Result<i32, Box<dyn Error>> {
 }
 
 fn main() -> Result<(), Box<dyn Error>> {
-    // read in input first
     let program = std::fs::read_to_string(INPUT_PATH)?;
 
     let distance = part_one(&program)?;
     println!("Part One: {}", distance);
 
     let distance = part_two(&program)?;
-    println!("Part One: {}", distance);
+    println!("Part Two: {}", distance);
 
     Ok(())
 }
