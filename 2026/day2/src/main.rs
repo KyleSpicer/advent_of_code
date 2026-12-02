@@ -30,7 +30,8 @@ fn part_one(program: &str) -> Result<i32, Box<dyn Error>> {
 }
 
 fn part_two(program: &str) -> Result<i32, Box<dyn Error>> {
-    // copys program into a list of chars
+
+    // copy program into a list of chars
     let mut chars: Vec<char> = program.trim().chars().collect();
     let mut pos = 0; // starts at 0
     let mut distance = 0;
