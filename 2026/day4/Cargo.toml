@@ -1,0 +1,9 @@
+[package]
+name = "day4"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+aoc = { version = "0.1.0", path = "../aoc" }
+tracing = { version = "0.1", default-features = false, features = ["std"] }
+tracing-subscriber = { version = "0.3", default-features = false, features = ["fmt", "std"] }
